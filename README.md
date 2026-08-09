@@ -9,7 +9,6 @@
 ![Frontend](https://img.shields.io/badge/Frontend-React-61DAFB)
 
 ---
-
 ## 📌 Overview
 
 DormOS is a distributed Operating Systems project designed for computer laboratories in educational institutions.
